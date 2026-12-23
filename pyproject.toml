@@ -3,7 +3,7 @@ name = "spiffworkflow-connector"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = "==3.15.3"
 dependencies = [
     "boto3==1.43.126",
     "falcon==4.4.0",
